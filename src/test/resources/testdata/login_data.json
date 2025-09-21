@@ -1,0 +1,31 @@
+{
+  "valid_credentials": [
+    {
+      "username": "Admin",
+      "password": "admin123",
+      "expectedResult": "success"
+    }
+  ],
+  "invalid_credentials": [
+    {
+      "username": "invaliduser",
+      "password": "invalidpass",
+      "expectedResult": "failure"
+    },
+    {
+      "username": "Admin",
+      "password": "wrongpass",
+      "expectedResult": "failure"
+    },
+    {
+      "username": "",
+      "password": "admin123",
+      "expectedResult": "failure"
+    },
+    {
+      "username": "Admin",
+      "password": "",
+      "expectedResult": "failure"
+    }
+  ]
+}

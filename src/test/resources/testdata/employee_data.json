@@ -1,0 +1,34 @@
+{
+  "valid_employees": [
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "middleName": "Michael",
+      "employeeId": "EMP001",
+      "jobTitle": "Software Engineer",
+      "email": "john.doe@example.com",
+      "phoneNumber": "1234567890"
+    },
+    {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "middleName": "Elizabeth",
+      "employeeId": "EMP002",
+      "jobTitle": "QA Engineer",
+      "email": "jane.smith@example.com",
+      "phoneNumber": "0987654321"
+    }
+  ],
+  "invalid_employees": [
+    {
+      "firstName": "",
+      "lastName": "Doe",
+      "expectedError": "First Name is required"
+    },
+    {
+      "firstName": "John",
+      "lastName": "",
+      "expectedError": "Last Name is required"
+    }
+  ]
+}

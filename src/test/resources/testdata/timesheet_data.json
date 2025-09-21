@@ -1,0 +1,22 @@
+{
+  "valid_timesheets": [
+    {
+      "project": "OrangeHRM",
+      "activity": "Requirement Gathering",
+      "mondayComment": "Meeting with clients",
+      "tuesdayComment": "Documentation review",
+      "wednesdayComment": "Requirements analysis",
+      "thursdayComment": "Stakeholder meeting",
+      "fridayComment": "Final review"
+    },
+    {
+      "project": "OrangeHRM",
+      "activity": "Development",
+      "mondayComment": "Code implementation",
+      "tuesdayComment": "Unit testing",
+      "wednesdayComment": "Code review",
+      "thursdayComment": "Bug fixes",
+      "fridayComment": "Integration testing"
+    }
+  ]
+}

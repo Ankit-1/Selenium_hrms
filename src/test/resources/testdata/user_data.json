@@ -1,0 +1,40 @@
+{
+  "valid_users": [
+    {
+      "username": "testuser1",
+      "password": "TestPass123!",
+      "confirmPassword": "TestPass123!",
+      "role": "Admin",
+      "status": "Enabled",
+      "employeeName": "John Doe"
+    },
+    {
+      "username": "testuser2",
+      "password": "TestPass456!",
+      "confirmPassword": "TestPass456!",
+      "role": "ESS",
+      "status": "Enabled",
+      "employeeName": "Jane Smith"
+    }
+  ],
+  "invalid_users": [
+    {
+      "username": "Admin",
+      "password": "TestPass123!",
+      "confirmPassword": "TestPass123!",
+      "role": "Admin",
+      "status": "Enabled",
+      "employeeName": "John Doe",
+      "expectedError": "Username already exists"
+    },
+    {
+      "username": "testuser3",
+      "password": "TestPass123!",
+      "confirmPassword": "DifferentPass123!",
+      "role": "Admin",
+      "status": "Enabled",
+      "employeeName": "John Doe",
+      "expectedError": "Passwords do not match"
+    }
+  ]
+}

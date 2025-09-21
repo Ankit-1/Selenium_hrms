@@ -1,0 +1,38 @@
+{
+  "valid_leaves": [
+    {
+      "leaveType": "US - Vacation",
+      "fromDate": "2024-01-15",
+      "toDate": "2024-01-17",
+      "comment": "Family vacation",
+      "partialDays": "All Days",
+      "duration": "Specify Time",
+      "startTime": "09:00",
+      "endTime": "17:00"
+    },
+    {
+      "leaveType": "US - Personal",
+      "fromDate": "2024-02-01",
+      "toDate": "2024-02-01",
+      "comment": "Personal appointment",
+      "partialDays": "All Days",
+      "duration": "Full Day"
+    }
+  ],
+  "invalid_leaves": [
+    {
+      "leaveType": "US - Vacation",
+      "fromDate": "2024-01-20",
+      "toDate": "2024-01-18",
+      "comment": "Invalid date range",
+      "expectedError": "End date should be after start date"
+    },
+    {
+      "leaveType": "US - Vacation",
+      "fromDate": "2024-12-25",
+      "toDate": "2024-12-30",
+      "comment": "Insufficient balance",
+      "expectedError": "Insufficient leave balance"
+    }
+  ]
+}
